@@ -1,0 +1,55 @@
+<!doctype html><html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Configurações — SGPD</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<div class="app">
+  <aside class="sidebar">
+    <a class="brand" href="dashboard.html">
+      <div class="brand-logo">S</div>
+      <div><div class="brand-name" style="color:#fff">SGPD</div><div class="brand-sub" style="color:rgba(255,255,255,.7)">Gestão Digital</div></div>
+    </a>
+    <nav class="side-nav"><a class="" href="dashboard.html"><span style="width:18px;display:inline-block;text-align:center">🏠</span><span>Dashboard</span></a><a class="" href="processos.html"><span style="width:18px;display:inline-block;text-align:center">📁</span><span>Processos</span></a><a class="" href="novo-processo.html"><span style="width:18px;display:inline-block;text-align:center">➕</span><span>Novo Processo</span></a><a class="" href="usuarios.html"><span style="width:18px;display:inline-block;text-align:center">👥</span><span>Usuários</span></a><a class="" href="relatorios.html"><span style="width:18px;display:inline-block;text-align:center">📊</span><span>Relatórios</span></a><a class=" active" href="configuracoes.html"><span style="width:18px;display:inline-block;text-align:center">⚙</span><span>Configurações</span></a></nav>
+    <div class="side-foot"><a href="index.html"><span style="width:18px;display:inline-block;text-align:center">↩</span><span>Sair</span></a></div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="search"><input placeholder="Buscar processo, usuário ou documento…"></div>
+      <div class="bell">🔔</div>
+      <div class="user"><div class="info"><b>Ana Ribeiro</b><span>Analista Sênior</span></div><div class="avatar">AR</div></div>
+    </header>
+    <div class="crumb">SGPD / <b>Configurações</b></div>
+    <main class="content">
+<div class="page-head"><div><h1>Configurações</h1><p>Preferências da conta, notificações e segurança.</p></div></div>
+<div class="tabs"><a class="active">Perfil</a><a>Notificações</a><a>Segurança</a><a>Integrações</a></div>
+<div class="card">
+  <h3>Dados do perfil</h3>
+  <form onsubmit="event.preventDefault();alert('Alterações salvas com sucesso!')">
+    <div class="form-grid">
+      <div class="field"><label>Nome completo</label><input value="Ana Ribeiro"></div>
+      <div class="field"><label>E-mail</label><input value="ana.ribeiro@orgao.gov.br"></div>
+      <div class="field"><label>Cargo</label><input value="Analista Sênior"></div>
+      <div class="field"><label>Setor</label><select><option>TI</option><option>RH</option><option>Financeiro</option><option>Jurídico</option><option>Compras</option></select></div>
+      <div class="field"><label>Telefone</label><input value="(11) 98765-4321"></div>
+      <div class="field"><label>Matrícula</label><input value="SRV-00428" readonly></div>
+    </div>
+    <div style="display:flex;gap:10px;justify-content:flex-end;margin-top:24px">
+      <button class="btn btn-outline" type="reset">Cancelar</button>
+      <button class="btn btn-primary" type="submit">Salvar alterações →</button>
+    </div>
+  </form>
+</div>
+<div class="card">
+  <h3>Notificações</h3>
+  <div style="display:flex;flex-direction:column;gap:14px">
+    <label style="display:flex;justify-content:space-between;align-items:center"><div><b>Novos processos atribuídos</b><div style="font-size:13px;color:var(--muted)">Receber e-mail quando um processo for designado a você</div></div><input type="checkbox" checked></label>
+    <label style="display:flex;justify-content:space-between;align-items:center"><div><b>Prazos próximos do vencimento</b><div style="font-size:13px;color:var(--muted)">Alerta 48h antes do limite</div></div><input type="checkbox" checked></label>
+    <label style="display:flex;justify-content:space-between;align-items:center"><div><b>Pareceres e movimentações</b><div style="font-size:13px;color:var(--muted)">Atualizações em processos que você acompanha</div></div><input type="checkbox"></label>
+    <label style="display:flex;justify-content:space-between;align-items:center"><div><b>Resumo semanal</b><div style="font-size:13px;color:var(--muted)">Relatório enviado toda segunda-feira</div></div><input type="checkbox" checked></label>
+  </div>
+</div>
+    </main>
+  </div>
+</div>
+</body></html>

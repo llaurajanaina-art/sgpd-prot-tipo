@@ -1,0 +1,72 @@
+<!doctype html><html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Relatórios — SGPD</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<div class="app">
+  <aside class="sidebar">
+    <a class="brand" href="dashboard.html">
+      <div class="brand-logo">S</div>
+      <div><div class="brand-name" style="color:#fff">SGPD</div><div class="brand-sub" style="color:rgba(255,255,255,.7)">Gestão Digital</div></div>
+    </a>
+    <nav class="side-nav"><a class="" href="dashboard.html"><span style="width:18px;display:inline-block;text-align:center">🏠</span><span>Dashboard</span></a><a class="" href="processos.html"><span style="width:18px;display:inline-block;text-align:center">📁</span><span>Processos</span></a><a class="" href="novo-processo.html"><span style="width:18px;display:inline-block;text-align:center">➕</span><span>Novo Processo</span></a><a class="" href="usuarios.html"><span style="width:18px;display:inline-block;text-align:center">👥</span><span>Usuários</span></a><a class=" active" href="relatorios.html"><span style="width:18px;display:inline-block;text-align:center">📊</span><span>Relatórios</span></a><a class="" href="configuracoes.html"><span style="width:18px;display:inline-block;text-align:center">⚙</span><span>Configurações</span></a></nav>
+    <div class="side-foot"><a href="index.html"><span style="width:18px;display:inline-block;text-align:center">↩</span><span>Sair</span></a></div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="search"><input placeholder="Buscar processo, usuário ou documento…"></div>
+      <div class="bell">🔔</div>
+      <div class="user"><div class="info"><b>Ana Ribeiro</b><span>Analista Sênior</span></div><div class="avatar">AR</div></div>
+    </header>
+    <div class="crumb">SGPD / <b>Relatórios</b></div>
+    <main class="content">
+<div class="page-head">
+  <div><h1>Relatórios</h1><p>Indicadores analíticos e exportação de dados consolidados.</p></div>
+  <button class="btn btn-primary">⬇ Exportar PDF</button>
+</div>
+<div class="kpis">
+  <div class="kpi"><div class="lbl">SLA cumprido</div><div class="val">87%</div><div class="delta up">↑ 3 p.p.</div></div>
+  <div class="kpi"><div class="lbl">Tempo médio</div><div class="val">7,3 d</div><div class="delta up">↓ 1,2 d</div></div>
+  <div class="kpi"><div class="lbl">Reaberturas</div><div class="val">4%</div><div class="delta up">↓ 1 p.p.</div></div>
+  <div class="kpi"><div class="lbl">Satisfação</div><div class="val">4,6</div><div class="delta up">de 5,0</div></div>
+</div>
+<div class="grid-2">
+  <div class="card">
+    <h3>Volume mensal de processos</h3>
+    <div class="chart">
+      <div class="col"><div class="bar-v" style="height:35%"></div><span>Jan</span></div>
+      <div class="col"><div class="bar-v" style="height:50%"></div><span>Fev</span></div>
+      <div class="col"><div class="bar-v" style="height:45%"></div><span>Mar</span></div>
+      <div class="col"><div class="bar-v" style="height:65%"></div><span>Abr</span></div>
+      <div class="col"><div class="bar-v" style="height:78%"></div><span>Mai</span></div>
+      <div class="col"><div class="bar-v" style="height:92%"></div><span>Jun</span></div>
+    </div>
+  </div>
+  <div class="card">
+    <h3>Tempo médio por setor (dias)</h3>
+    <div style="display:flex;flex-direction:column;gap:14px;margin-top:8px">
+      <div class="bar-row"><div class="lbl"><span>RH</span><b>5,2</b></div><div class="bar s"><i style="width:52%"></i></div></div>
+      <div class="bar-row"><div class="lbl"><span>Financeiro</span><b>6,8</b></div><div class="bar s"><i style="width:68%"></i></div></div>
+      <div class="bar-row"><div class="lbl"><span>Compras</span><b>9,1</b></div><div class="bar w"><i style="width:91%"></i></div></div>
+      <div class="bar-row"><div class="lbl"><span>Jurídico</span><b>8,4</b></div><div class="bar w"><i style="width:84%"></i></div></div>
+      <div class="bar-row"><div class="lbl"><span>TI</span><b>4,7</b></div><div class="bar s"><i style="width:47%"></i></div></div>
+    </div>
+  </div>
+</div>
+<div class="card">
+  <h3>Resumo por status</h3>
+  <table>
+    <thead><tr><th>Status</th><th>Total</th><th>%</th><th>Tendência</th></tr></thead>
+    <tbody>
+      <tr><td><span class="badge b-andamento">Em andamento</span></td><td>84</td><td>49%</td><td><span style="color:var(--success)">↑ 8%</span></td></tr>
+      <tr><td><span class="badge b-pendente">Pendentes</span></td><td>38</td><td>22%</td><td><span style="color:var(--danger)">↑ 4%</span></td></tr>
+      <tr><td><span class="badge b-concluido">Concluídos</span></td><td>96</td><td>56%</td><td><span style="color:var(--success)">↑ 12%</span></td></tr>
+      <tr><td><span class="badge b-atrasado">Atrasados</span></td><td>12</td><td>7%</td><td><span style="color:var(--success)">↓ 3%</span></td></tr>
+    </tbody>
+  </table>
+</div>
+    </main>
+  </div>
+</div>
+</body></html>

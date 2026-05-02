@@ -1,0 +1,33 @@
+<!doctype html><html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Login — SGPD</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<div class="login-wrap">
+  <div class="login-side">
+    <a class="brand" href="index.html">
+      <div class="brand-logo">S</div>
+      <div><div class="brand-name" style="color:#fff">SGPD</div><div class="brand-sub" style="color:rgba(255,255,255,.7)">Gestão de Processos Digitais</div></div>
+    </a>
+    <div>
+      <h2>Acesso seguro<br>aos processos da sua organização.</h2>
+      <p>Autenticação institucional com perfis e auditoria de todas as ações realizadas no sistema.</p>
+    </div>
+    <p style="opacity:.6;font-size:13px">© 2026 SGPD</p>
+  </div>
+  <div class="login-form">
+    <div class="login-box">
+      <h1>Entrar no sistema</h1>
+      <p class="sub">Use suas credenciais institucionais.</p>
+      <form onsubmit="event.preventDefault();window.location='dashboard.html'">
+        <div class="field" style="margin-bottom:14px"><label>E-mail</label><input type="email" placeholder="usuario@orgao.gov.br" value="ana.ribeiro@orgao.gov.br" required></div>
+        <div class="field" style="margin-bottom:14px"><label>Senha</label><input type="password" placeholder="••••••••" value="senha123" required></div>
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:8px"><label><input type="checkbox" checked> Lembrar-me</label><a href="#" style="color:var(--primary-2)">Esqueci a senha</a></div>
+        <button class="btn btn-primary" type="submit">Entrar →</button>
+      </form>
+      <div class="alt">Não tem acesso? <a href="#">Solicitar cadastro</a></div>
+    </div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,46 @@
+<!doctype html><html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Novo Processo — SGPD</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<div class="app">
+  <aside class="sidebar">
+    <a class="brand" href="dashboard.html">
+      <div class="brand-logo">S</div>
+      <div><div class="brand-name" style="color:#fff">SGPD</div><div class="brand-sub" style="color:rgba(255,255,255,.7)">Gestão Digital</div></div>
+    </a>
+    <nav class="side-nav"><a class="" href="dashboard.html"><span style="width:18px;display:inline-block;text-align:center">🏠</span><span>Dashboard</span></a><a class="" href="processos.html"><span style="width:18px;display:inline-block;text-align:center">📁</span><span>Processos</span></a><a class=" active" href="novo-processo.html"><span style="width:18px;display:inline-block;text-align:center">➕</span><span>Novo Processo</span></a><a class="" href="usuarios.html"><span style="width:18px;display:inline-block;text-align:center">👥</span><span>Usuários</span></a><a class="" href="relatorios.html"><span style="width:18px;display:inline-block;text-align:center">📊</span><span>Relatórios</span></a><a class="" href="configuracoes.html"><span style="width:18px;display:inline-block;text-align:center">⚙</span><span>Configurações</span></a></nav>
+    <div class="side-foot"><a href="index.html"><span style="width:18px;display:inline-block;text-align:center">↩</span><span>Sair</span></a></div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="search"><input placeholder="Buscar processo, usuário ou documento…"></div>
+      <div class="bell">🔔</div>
+      <div class="user"><div class="info"><b>Ana Ribeiro</b><span>Analista Sênior</span></div><div class="avatar">AR</div></div>
+    </header>
+    <div class="crumb">SGPD / <a href='processos.html'>Processos</a> / <b>Novo</b></div>
+    <main class="content">
+<div class="page-head"><div><h1>Novo Processo</h1><p>Preencha as informações para abrir um processo digital.</p></div></div>
+<div class="card">
+  <form onsubmit="event.preventDefault();alert('Processo aberto com sucesso! Protocolo: 2026/0143');window.location='processos.html'">
+    <div class="form-grid">
+      <div class="field"><label>Assunto *</label><input placeholder="Ex.: Contratação de fornecedor" required></div>
+      <div class="field"><label>Setor responsável *</label><select required><option>Selecione…</option><option>Recursos Humanos</option><option>Financeiro</option><option>Jurídico</option><option>Compras</option><option>TI</option></select></div>
+      <div class="field"><label>Tipo de processo *</label><select required><option>Selecione…</option><option>Administrativo</option><option>Aquisição</option><option>Contratação</option><option>Solicitação interna</option></select></div>
+      <div class="field"><label>Prioridade</label><select><option>Normal</option><option>Alta</option><option>Urgente</option></select></div>
+      <div class="field"><label>Data limite</label><input type="date"></div>
+      <div class="field"><label>Solicitante</label><input value="Ana Ribeiro" readonly></div>
+      <div class="field full"><label>Descrição *</label><textarea rows="5" placeholder="Descreva o objeto do processo, justificativa e observações relevantes." required></textarea></div>
+      <div class="field full"><label>Anexar documentos</label><input type="file" multiple><small>PDF, DOCX, JPG ou PNG (máx. 10MB cada)</small></div>
+    </div>
+    <div style="display:flex;gap:10px;justify-content:flex-end;margin-top:24px">
+      <a class="btn btn-outline" href="processos.html">Cancelar</a>
+      <button class="btn btn-primary" type="submit">Abrir processo →</button>
+    </div>
+  </form>
+</div>
+    </main>
+  </div>
+</div>
+</body></html>

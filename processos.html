@@ -1,0 +1,53 @@
+<!doctype html><html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Processos — SGPD</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<div class="app">
+  <aside class="sidebar">
+    <a class="brand" href="dashboard.html">
+      <div class="brand-logo">S</div>
+      <div><div class="brand-name" style="color:#fff">SGPD</div><div class="brand-sub" style="color:rgba(255,255,255,.7)">Gestão Digital</div></div>
+    </a>
+    <nav class="side-nav"><a class="" href="dashboard.html"><span style="width:18px;display:inline-block;text-align:center">🏠</span><span>Dashboard</span></a><a class=" active" href="processos.html"><span style="width:18px;display:inline-block;text-align:center">📁</span><span>Processos</span></a><a class="" href="novo-processo.html"><span style="width:18px;display:inline-block;text-align:center">➕</span><span>Novo Processo</span></a><a class="" href="usuarios.html"><span style="width:18px;display:inline-block;text-align:center">👥</span><span>Usuários</span></a><a class="" href="relatorios.html"><span style="width:18px;display:inline-block;text-align:center">📊</span><span>Relatórios</span></a><a class="" href="configuracoes.html"><span style="width:18px;display:inline-block;text-align:center">⚙</span><span>Configurações</span></a></nav>
+    <div class="side-foot"><a href="index.html"><span style="width:18px;display:inline-block;text-align:center">↩</span><span>Sair</span></a></div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="search"><input placeholder="Buscar processo, usuário ou documento…"></div>
+      <div class="bell">🔔</div>
+      <div class="user"><div class="info"><b>Ana Ribeiro</b><span>Analista Sênior</span></div><div class="avatar">AR</div></div>
+    </header>
+    <div class="crumb">SGPD / <a href='processos.html'>Processos</a> / <b>Lista</b></div>
+    <main class="content">
+<div class="page-head">
+  <div><h1>Processos</h1><p>Listagem completa com filtros por status, setor e prioridade.</p></div>
+  <a class="btn btn-primary" href="novo-processo.html">+ Novo processo</a>
+</div>
+<div class="card">
+  <div class="filters">
+    <span class="chip active">Todos (142)</span>
+    <span class="chip">Em andamento (84)</span>
+    <span class="chip">Pendentes (38)</span>
+    <span class="chip">Concluídos (96)</span>
+    <span class="chip">Atrasados (12)</span>
+  </div>
+  <table>
+    <thead><tr><th>Protocolo</th><th>Assunto</th><th>Solicitante</th><th>Setor</th><th>Abertura</th><th>Prazo</th><th>Status</th><th></th></tr></thead>
+    <tbody>
+      <tr><td><b>2026/0142</b></td><td>Contratação de fornecedor</td><td>Carlos Mendes</td><td>Compras</td><td>02/05/2026</td><td>15/05/2026</td><td><span class="badge b-andamento">Em andamento</span></td><td><a href="processo-detalhe.html" class="btn btn-ghost btn-sm">Ver →</a></td></tr>
+      <tr><td><b>2026/0141</b></td><td>Solicitação de férias</td><td>Marina Souza</td><td>RH</td><td>01/05/2026</td><td>10/05/2026</td><td><span class="badge b-pendente">Pendente</span></td><td><a href="processo-detalhe.html" class="btn btn-ghost btn-sm">Ver →</a></td></tr>
+      <tr><td><b>2026/0140</b></td><td>Renovação de contrato</td><td>João Pereira</td><td>Jurídico</td><td>28/04/2026</td><td>05/05/2026</td><td><span class="badge b-concluido">Concluído</span></td><td><a href="processo-detalhe.html" class="btn btn-ghost btn-sm">Ver →</a></td></tr>
+      <tr><td><b>2026/0139</b></td><td>Aquisição de equipamento</td><td>Beatriz Lima</td><td>TI</td><td>20/04/2026</td><td>30/04/2026</td><td><span class="badge b-atrasado">Atrasado</span></td><td><a href="processo-detalhe.html" class="btn btn-ghost btn-sm">Ver →</a></td></tr>
+      <tr><td><b>2026/0138</b></td><td>Reembolso de despesas</td><td>Felipe Castro</td><td>Financeiro</td><td>25/04/2026</td><td>09/05/2026</td><td><span class="badge b-andamento">Em andamento</span></td><td><a href="processo-detalhe.html" class="btn btn-ghost btn-sm">Ver →</a></td></tr>
+      <tr><td><b>2026/0137</b></td><td>Treinamento equipe</td><td>Lucia Alves</td><td>RH</td><td>22/04/2026</td><td>20/05/2026</td><td><span class="badge b-andamento">Em andamento</span></td><td><a href="processo-detalhe.html" class="btn btn-ghost btn-sm">Ver →</a></td></tr>
+      <tr><td><b>2026/0136</b></td><td>Auditoria interna</td><td>Roberto Dias</td><td>Jurídico</td><td>18/04/2026</td><td>30/05/2026</td><td><span class="badge b-pendente">Pendente</span></td><td><a href="processo-detalhe.html" class="btn btn-ghost btn-sm">Ver →</a></td></tr>
+      <tr><td><b>2026/0135</b></td><td>Manutenção predial</td><td>Sandra Nunes</td><td>Compras</td><td>15/04/2026</td><td>28/04/2026</td><td><span class="badge b-concluido">Concluído</span></td><td><a href="processo-detalhe.html" class="btn btn-ghost btn-sm">Ver →</a></td></tr>
+    </tbody>
+  </table>
+</div>
+    </main>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,53 @@
+<!doctype html><html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Usuários — SGPD</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<div class="app">
+  <aside class="sidebar">
+    <a class="brand" href="dashboard.html">
+      <div class="brand-logo">S</div>
+      <div><div class="brand-name" style="color:#fff">SGPD</div><div class="brand-sub" style="color:rgba(255,255,255,.7)">Gestão Digital</div></div>
+    </a>
+    <nav class="side-nav"><a class="" href="dashboard.html"><span style="width:18px;display:inline-block;text-align:center">🏠</span><span>Dashboard</span></a><a class="" href="processos.html"><span style="width:18px;display:inline-block;text-align:center">📁</span><span>Processos</span></a><a class="" href="novo-processo.html"><span style="width:18px;display:inline-block;text-align:center">➕</span><span>Novo Processo</span></a><a class=" active" href="usuarios.html"><span style="width:18px;display:inline-block;text-align:center">👥</span><span>Usuários</span></a><a class="" href="relatorios.html"><span style="width:18px;display:inline-block;text-align:center">📊</span><span>Relatórios</span></a><a class="" href="configuracoes.html"><span style="width:18px;display:inline-block;text-align:center">⚙</span><span>Configurações</span></a></nav>
+    <div class="side-foot"><a href="index.html"><span style="width:18px;display:inline-block;text-align:center">↩</span><span>Sair</span></a></div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="search"><input placeholder="Buscar processo, usuário ou documento…"></div>
+      <div class="bell">🔔</div>
+      <div class="user"><div class="info"><b>Ana Ribeiro</b><span>Analista Sênior</span></div><div class="avatar">AR</div></div>
+    </header>
+    <div class="crumb">SGPD / <b>Usuários</b></div>
+    <main class="content">
+<div class="page-head">
+  <div><h1>Usuários</h1><p>Gestão de servidores cadastrados, perfis e permissões.</p></div>
+  <button class="btn btn-primary">+ Novo usuário</button>
+</div>
+<div class="kpis">
+  <div class="kpi"><div class="lbl">Total de usuários</div><div class="val">68</div></div>
+  <div class="kpi"><div class="lbl">Ativos</div><div class="val">62</div><div class="delta up">91%</div></div>
+  <div class="kpi"><div class="lbl">Administradores</div><div class="val">5</div></div>
+  <div class="kpi"><div class="lbl">Acessos hoje</div><div class="val">41</div><div class="delta up">↑ 7</div></div>
+</div>
+<div class="card">
+  <div class="filters">
+    <span class="chip active">Todos</span><span class="chip">Administradores</span><span class="chip">Analistas</span><span class="chip">Solicitantes</span><span class="chip">Inativos</span>
+  </div>
+  <table>
+    <thead><tr><th>Usuário</th><th>E-mail</th><th>Setor</th><th>Perfil</th><th>Status</th><th></th></tr></thead>
+    <tbody>
+      <tr><td><div style="display:flex;align-items:center;gap:10px"><div class="avatar">AR</div><b>Ana Ribeiro</b></div></td><td>ana.ribeiro@orgao.gov.br</td><td>TI</td><td>Analista Sênior</td><td><span class="badge b-concluido">Ativo</span></td><td><a class="btn btn-ghost btn-sm">Editar</a></td></tr>
+      <tr><td><div style="display:flex;align-items:center;gap:10px"><div class="avatar" style="background:linear-gradient(135deg,#1e9d6b,#0f6d49)">CM</div><b>Carlos Mendes</b></div></td><td>carlos.mendes@orgao.gov.br</td><td>Compras</td><td>Solicitante</td><td><span class="badge b-concluido">Ativo</span></td><td><a class="btn btn-ghost btn-sm">Editar</a></td></tr>
+      <tr><td><div style="display:flex;align-items:center;gap:10px"><div class="avatar" style="background:linear-gradient(135deg,#f5a623,#ef7d10)">JP</div><b>João Pereira</b></div></td><td>joao.pereira@orgao.gov.br</td><td>Jurídico</td><td>Analista</td><td><span class="badge b-concluido">Ativo</span></td><td><a class="btn btn-ghost btn-sm">Editar</a></td></tr>
+      <tr><td><div style="display:flex;align-items:center;gap:10px"><div class="avatar" style="background:linear-gradient(135deg,#d63b3b,#a71f1f)">MS</div><b>Marina Souza</b></div></td><td>marina.souza@orgao.gov.br</td><td>RH</td><td>Administrador</td><td><span class="badge b-concluido">Ativo</span></td><td><a class="btn btn-ghost btn-sm">Editar</a></td></tr>
+      <tr><td><div style="display:flex;align-items:center;gap:10px"><div class="avatar" style="background:linear-gradient(135deg,#5a6b86,#3a4863)">FC</div><b>Felipe Castro</b></div></td><td>felipe.castro@orgao.gov.br</td><td>Financeiro</td><td>Solicitante</td><td><span class="badge b-pendente">Pendente</span></td><td><a class="btn btn-ghost btn-sm">Editar</a></td></tr>
+      <tr><td><div style="display:flex;align-items:center;gap:10px"><div class="avatar">BL</div><b>Beatriz Lima</b></div></td><td>beatriz.lima@orgao.gov.br</td><td>TI</td><td>Analista</td><td><span class="badge b-concluido">Ativo</span></td><td><a class="btn btn-ghost btn-sm">Editar</a></td></tr>
+    </tbody>
+  </table>
+</div>
+    </main>
+  </div>
+</div>
+</body></html>
